@@ -84,6 +84,7 @@
     tree
     htop
     jq
+    unzip
   ];
 
   programs.fish.enable = true;
