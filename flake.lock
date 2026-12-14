@@ -227,11 +227,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1767905068,
-        "narHash": "sha256-/yyE/0/e+SKxu6r2bc8L1DcP6y86geaHaaWsi+bdYBo=",
+        "lastModified": 1797238911,
+        "narHash": "sha256-Qk9BNkRXDdNsYQefckCSx8Q9TjHI+OP2sEn6E6jJPZw=",
         "owner": "kesefon",
         "repo": "nix-chuwi-minibook-x",
-        "rev": "04ae85b2b27d72c69f33974b081fee5239c01283",
+        "rev": "1e765a10ee4ac49c3d7a882fed66abc37d56c501",
         "type": "github"
       },
       "original": {
