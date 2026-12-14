@@ -28,7 +28,7 @@
   system.autoUpgrade = {
     enable = true;
     upgrade = false;
-    flake = "github:kesefon/nixOS-nurSchmerz/rolling";
+    flake = "github:kesefon/nixOS-nurSchmerz/miau";
     runGarbageCollection = true;
   };
   nix.gc = {
@@ -84,6 +84,7 @@
     tree
     htop
     jq
+    unzip
   ];
 
   programs.fish.enable = true;
