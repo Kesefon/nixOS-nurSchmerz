@@ -1,6 +1,31 @@
-{ config, pkgs, ... }:
-
 {
+  modulesPath,
+  config,
+  pkgs,
+  nixpkgs,
+  lib,
+  ...
+}:
+
+let
+  originalRenameModule = builtins.readFile (modulesPath + "/rename.nix");
+
+  patchedRenameModule = builtins.toFile "rename.nix" (
+    builtins.replaceStrings
+      [ "(mkRemovedOptionModule [ \"services\" \"sharkey\" ] ''\n      services.sharkey has been removed together with pkgs.sharkey.\n    '')" ]
+      [ "" ]
+      originalRenameModule
+  );
+in
+{
+  disabledModules = [ "rename.nix" ];
+  imports = [ patchedRenameModule ../pkgs/sharkey/module.nix ];
+  nixpkgs.overlays = [
+    (final: prev: {
+      sharkey = final.callPackage ../pkgs/sharkey/package.nix { };
+    })
+  ];
+
   nixpkgs.config.permittedInsecurePackages = [
     "pnpm-10.34.0"
   ];
