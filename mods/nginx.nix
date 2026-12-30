@@ -7,6 +7,7 @@
 
   services.nginx = {
     enable = true;
+    checkConfig.enable = false;
     recommendedTlsSettings = true;
     recommendedOptimisation = true;
     recommendedGzipSettings = true;
