@@ -28,22 +28,22 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "sharkey";
-  version = "2025.4.7";
+  version = "2025.4.8";
 
   src = fetchFromGitLab {
     domain = "activitypub.software";
     owner = "TransFem-org";
     repo = "Sharkey";
     tag = finalAttrs.version;
-    hash = "sha256-Gfn/oB9cc7LCeQxrfxuCmF7Z9A3VUGZwnhBip07c0kY=";
+    hash = "sha256-+/CntxFWU6Fh54Oj1X2txacltHYs0QFlcZFK19iTJ0A=";
     fetchSubmodules = true;
   };
 
   pnpmDeps = fetchPnpmDeps {
     inherit (finalAttrs) pname version src;
     pnpm = pnpm;
-    fetcherVersion = 3;
-    hash = "sha256-wrA5Huv7b/P+5MNbScN9KzNwdHMtuceHu+Lw/C9lKlI=";
+    fetcherVersion = 5;
+    hash = "sha256-H1AShkdL9HGaxuxnR+vMygo4Fhkpt1OIl1MPlCvTORU=";
   };
 
   nativeBuildInputs = [

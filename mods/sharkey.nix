@@ -12,14 +12,19 @@ let
 
   patchedRenameModule = builtins.toFile "rename.nix" (
     builtins.replaceStrings
-      [ "(mkRemovedOptionModule [ \"services\" \"sharkey\" ] ''\n      services.sharkey has been removed together with pkgs.sharkey.\n    '')" ]
+      [
+        "(mkRemovedOptionModule [ \"services\" \"sharkey\" ] ''\n      services.sharkey has been removed together with pkgs.sharkey.\n    '')"
+      ]
       [ "" ]
       originalRenameModule
   );
 in
 {
   disabledModules = [ "rename.nix" ];
-  imports = [ patchedRenameModule ../pkgs/sharkey/module.nix ];
+  imports = [
+    patchedRenameModule
+    ../pkgs/sharkey/module.nix
+  ];
   nixpkgs.overlays = [
     (final: prev: {
       sharkey = final.callPackage ../pkgs/sharkey/package.nix { };
