@@ -8,5 +8,6 @@
     ./git.nix
     ./fish.nix
     ./zen.nix
+    ./gram.nix
   ];
 }
