@@ -28,7 +28,7 @@
   system.autoUpgrade = {
     enable = true;
     upgrade = false;
-    flake = "github:kesefon/nixOS-nurSchmerz/miau";
+    flake = "github:kesefon/nixOS-nurSchmerz/rolling";
     runGarbageCollection = true;
   };
   nix.gc = {
