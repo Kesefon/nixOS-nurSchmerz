@@ -1,6 +1,6 @@
 { pkgs, ... }:
 let
-  mloader-fork = (pkgs.callPackage ./mloader-fork.nix { });
+  mloader-fork = (pkgs.callPackage ../pkgs/mloader-fork.nix { });
 
 in
 {

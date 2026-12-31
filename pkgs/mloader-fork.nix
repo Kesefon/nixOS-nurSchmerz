@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication rec {
-  pname = "mloader-fork";
+  pname = "mloader";
   version = "1.1.12";
   pyproject = true;
 
