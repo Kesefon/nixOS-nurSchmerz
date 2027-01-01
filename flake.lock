@@ -116,7 +116,7 @@
     "geolite2-asn-mmdb": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-xEzwkSHlAh87CeUeidK9VfR6TCPoLDKE6sYA5ypaPPo=",
+        "narHash": "sha256-47X+e3KkW3B1zMRETuFwRd3oG20MWke0rBIUzFVDYiU=",
         "type": "file",
         "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
       },
@@ -128,7 +128,7 @@
     "geolite2-city-mmdb": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-JXJHsExL0vp/TSg9MJP3/ubBoJaXSf1d/ik3+Z9l1I0=",
+        "narHash": "sha256-CBvGTsWc6DG2o0S8DRzaLLm+4i05QvrSwaVG2kbkxmQ=",
         "type": "file",
         "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-City.mmdb"
       },
@@ -140,7 +140,7 @@
     "geolite2-country-mmdb": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-/RtrfsnBIyoxEiAF2LWBjnr11X/5W6Q47e+1QlgaN7g=",
+        "narHash": "sha256-NTmMmIHyxUy5w9I1uWM2tAuXkJ1NYVarqV8xPG/Q668=",
         "type": "file",
         "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
       },
@@ -156,11 +156,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798625128,
-        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
+        "lastModified": 1798822959,
+        "narHash": "sha256-tpjTkpqqz2Ycv+to7TDnCtRO4O4UtjpN5cqQ5/bnE6k=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
+        "rev": "4b19d9a87173599cbc6fe1b58d6ca4515d93fdd5",
         "type": "github"
       },
       "original": {
@@ -197,11 +197,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798530607,
-        "narHash": "sha256-NdaCwYweILoRB5oQ0moIzKQt8jEG8iz5RITKekndzqk=",
+        "lastModified": 1798725720,
+        "narHash": "sha256-EgkMJOy9iMccn+naL02u+m4xc7aJwD2IvshuqCcWU2E=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
+        "rev": "1f935ac7edd18a3a189d8e9cd81c19e7525dedd4",
         "type": "github"
       },
       "original": {
@@ -236,11 +236,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798607392,
-        "narHash": "sha256-TIds2QkRuNg+rYjzteCjMqul1hewZ5tTmTzQhTqOXHA=",
+        "lastModified": 1798805908,
+        "narHash": "sha256-tFSL7VE5rJhhjRSrN8uc8RXroi1yYjuSLwPIabvCJU0=",
         "owner": "nix-community",
         "repo": "nixpkgs-xr",
-        "rev": "33456bfa734921cd274a3ff93e157d582b592460",
+        "rev": "f131e5d84301ef7eab0c08f04a9a1afa91b2718c",
         "type": "github"
       },
       "original": {
@@ -251,11 +251,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1798465808,
-        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "lastModified": 1798707818,
+        "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
         "type": "github"
       },
       "original": {
@@ -449,11 +449,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798616813,
-        "narHash": "sha256-XcTBkv2VI4L+qmMqvVLLXIBwFjWL0MKK7fzDYXGXEbs=",
+        "lastModified": 1798790159,
+        "narHash": "sha256-nw4cMk33SaaZe7dyF2A/kwyNP9iNGBRfdK/o9Lsjd4U=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "0bc97d1ec31598634408af5851eb78158e146799",
+        "rev": "5010e32623de48a08797e7d3f2993af0e61970f3",
         "type": "github"
       },
       "original": {
